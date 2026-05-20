@@ -1,3 +1,4 @@
+// Nome: Laura Brilhante, Anajulia Biscassi e Vinicius Brazão 
 import classes.Guerreiro;
 
 public class Main {
